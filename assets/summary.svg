@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="290" viewBox="0 0 500 290" role="img" aria-labelledby="t">
+<title id="t">About me: AI Engineer. 5+ years in, focused on LLM apps that run in production: RAG pipelines, multi-agent systems and MCP tools. I take AI from the first idea to go-live, then make it answer faster.</title>
+<defs>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c9cff"/><stop offset="0.5" stop-color="#b48cff"/><stop offset="1" stop-color="#4fd1c5"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+<radialGradient id="glow" cx="0.9" cy="0.9" r="0.7"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.3"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+<style>
+.t{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#e6ebff}
+.m{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#8b98c9}
+.c{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace;fill:#c9d3ff}
+.lbl{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace;fill:#8b98c9;letter-spacing:2px;font-size:15px;font-weight:600}
+.g{fill:url(#accent)}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</defs>
+<rect x="7" y="7" width="486" height="276" rx="18" fill="url(#bg)"/>
+<rect x="7" y="7" width="486" height="276" rx="18" fill="url(#glow)"/>
+<rect x="7.5" y="7.5" width="485" height="275" rx="17.5" fill="none" stroke="#1f2a4a"/>
+
+<circle cx="41" cy="53" r="5" fill="#34d399"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle><text class="lbl" x="54" y="58">ABOUT ME</text>
+<text class="t" x="34" y="104" font-size="27" font-weight="700"><tspan class="g">AI Engineer</tspan></text>
+<text class="m" x="36" y="144" font-size="18">5+ years in, focused on LLM apps that</text><text class="m" x="36" y="171" font-size="18">run in production: RAG pipelines,</text><text class="m" x="36" y="198" font-size="18">multi-agent systems and MCP tools.</text><text class="m" x="36" y="225" font-size="18">I take AI from the first idea to go-live,</text><text class="m" x="36" y="252" font-size="18">then make it answer faster.</text>
+
+</svg>

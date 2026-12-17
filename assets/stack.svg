@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="t">
+<title id="t">Stack. AI: AI: LangChain, LlamaIndex, OpenAI API, MCP, Embeddings, Vector DBs; CODE: Python, TypeScript, JavaScript, Node.js, GraphQL; CLOUD &amp; DATA: AWS, Docker, Kubernetes, PostgreSQL, MongoDB, Kafka</title>
+<defs>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c9cff"/><stop offset="0.5" stop-color="#b48cff"/><stop offset="1" stop-color="#4fd1c5"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+<radialGradient id="glow" cx="0.95" cy="0.5" r="0.7"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.3"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+<style>
+.t{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#e6ebff}
+.m{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#8b98c9}
+.c{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace;fill:#c9d3ff}
+.lbl{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace;fill:#8b98c9;letter-spacing:2px;font-size:15px;font-weight:600}
+.g{fill:url(#accent)}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</defs>
+<rect x="7" y="7" width="986" height="236" rx="18" fill="url(#bg)"/>
+<rect x="7" y="7" width="986" height="236" rx="18" fill="url(#glow)"/>
+<rect x="7.5" y="7.5" width="985" height="235" rx="17.5" fill="none" stroke="#1f2a4a"/>
+<text class="lbl" x="36" y="58">STACK</text>
+<text class="lbl" x="36" y="107" style="letter-spacing:1px">AI</text>
+<rect x="200.0" y="86" width="110.4" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="255.2" y="105" font-size="16" text-anchor="middle">LangChain</text>
+<rect x="320.4" y="86" width="120.0" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="380.4" y="105" font-size="16" text-anchor="middle">LlamaIndex</text>
+<rect x="450.4" y="86" width="120.0" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="510.4" y="105" font-size="16" text-anchor="middle">OpenAI API</text>
+<rect x="580.4" y="86" width="52.8" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="606.8" y="105" font-size="16" text-anchor="middle">MCP</text>
+<rect x="643.2" y="86" width="120.0" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="703.2" y="105" font-size="16" text-anchor="middle">Embeddings</text>
+<rect x="773.2" y="86" width="120.0" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="833.2" y="105" font-size="16" text-anchor="middle">Vector DBs</text>
+<text class="lbl" x="36" y="157" style="letter-spacing:1px">CODE</text>
+<rect x="200.0" y="136" width="81.6" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="240.8" y="155" font-size="16" text-anchor="middle">Python</text>
+<rect x="291.6" y="136" width="120.0" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="351.6" y="155" font-size="16" text-anchor="middle">TypeScript</text>
+<rect x="421.6" y="136" width="120.0" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="481.6" y="155" font-size="16" text-anchor="middle">JavaScript</text>
+<rect x="551.6" y="136" width="91.2" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="597.2" y="155" font-size="16" text-anchor="middle">Node.js</text>
+<rect x="652.8" y="136" width="91.2" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="698.4" y="155" font-size="16" text-anchor="middle">GraphQL</text>
+<text class="lbl" x="36" y="207" style="letter-spacing:1px">CLOUD &amp; DATA</text>
+<rect x="200.0" y="186" width="52.8" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="226.4" y="205" font-size="16" text-anchor="middle">AWS</text>
+<rect x="262.8" y="186" width="81.6" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="303.6" y="205" font-size="16" text-anchor="middle">Docker</text>
+<rect x="354.4" y="186" width="120.0" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="414.4" y="205" font-size="16" text-anchor="middle">Kubernetes</text>
+<rect x="484.4" y="186" width="120.0" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="544.4" y="205" font-size="16" text-anchor="middle">PostgreSQL</text>
+<rect x="614.4" y="186" width="91.2" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="660.0" y="205" font-size="16" text-anchor="middle">MongoDB</text>
+<rect x="715.6" y="186" width="72.0" height="32" rx="16.0" fill="#141d38" stroke="#2a3866"/><text class="c" x="751.6" y="205" font-size="16" text-anchor="middle">Kafka</text>
+</svg>

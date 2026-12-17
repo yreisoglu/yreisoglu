@@ -1,0 +1,6 @@
+<!-- Cards sit edge to edge on purpose: the gaps are drawn inside each SVG, so keep each row on one line with no spaces between tags. -->
+<p align="center">
+<img src="assets/hero.svg" width="100%" alt="Yasin Reisoglu, AI engineer in Istanbul. I build LLM apps that ship: RAG pipelines, multi-agent systems and MCP tools, running in production. 5+ years building software."><br>
+<img src="assets/about.svg" width="100%" alt="About me. Five years in, I build LLM apps that run in production. I take AI from the first idea to go-live, then make it answer faster. From question to answer: a bare prompt goes question, model, a guess; what I build goes question, retrieve, agents, MCP tools, answer. Focus: RAG pipelines, multi-agent systems, MCP integrations. Languages: Python, TypeScript, JavaScript. AI tools: LangChain, LlamaIndex, OpenAI API, embeddings, vector databases. Infrastructure: AWS, Docker, Kubernetes, Kafka, PostgreSQL, MongoDB. Recognition: 1st place, generative AI hackathon, 2024."><br>
+<a href="mailto:yasinreisoglu@outlook.com"><img src="assets/email.svg" width="50%" alt="Email: yasinreisoglu@outlook.com"></a><a href="https://www.linkedin.com/in/yasinreisoglu/"><img src="assets/linkedin.svg" width="50%" alt="LinkedIn: linkedin.com/in/yasinreisoglu"></a>
+</p>

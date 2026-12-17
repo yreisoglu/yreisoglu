@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="120" viewBox="0 0 500 120" role="img" aria-labelledby="t">
+<title id="t">Email: yasinreisoglu@outlook.com</title>
+<defs>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c9cff"/><stop offset="0.5" stop-color="#b48cff"/><stop offset="1" stop-color="#4fd1c5"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+<radialGradient id="glow" cx="0.95" cy="0.5" r="0.7"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.3"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+<style>
+.t{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#e6ebff}
+.m{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#8b98c9}
+.c{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace;fill:#c9d3ff}
+.lbl{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace;fill:#8b98c9;letter-spacing:2px;font-size:15px;font-weight:600}
+.g{fill:url(#accent)}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</defs>
+<rect x="7" y="7" width="486" height="106" rx="18" fill="url(#bg)"/>
+<rect x="7" y="7" width="486" height="106" rx="18" fill="url(#glow)"/>
+<rect x="7.5" y="7.5" width="485" height="105" rx="17.5" fill="none" stroke="#1f2a4a"/>
+<rect x="30" y="36" width="48" height="48" rx="10" fill="url(#accent)"/><path d="M41 49 h26 v22 h-26 z M41 49 l13 11 l13 -11" fill="none" stroke="#0b0d12" stroke-width="2.4" stroke-linejoin="round"/>
+<text class="t" x="96" y="58" font-size="22" font-weight="700">Email</text>
+<text class="c" x="96" y="84" font-size="16" style="fill:#8b98c9;font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace">yasinreisoglu@outlook.com</text>
+<text class="m" x="464" y="68" font-size="24" text-anchor="end">↗</text>
+
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="290" viewBox="0 0 500 290" role="img" aria-labelledby="t">
+<title id="t">Impact: cut LLM latency by 40%, made an API 4 times faster, and won first place at a hackathon.</title>
+<defs>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c9cff"/><stop offset="0.5" stop-color="#b48cff"/><stop offset="1" stop-color="#4fd1c5"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+<radialGradient id="glow" cx="0.1" cy="0.9" r="0.7"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.3"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+<style>
+.t{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#e6ebff}
+.m{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#8b98c9}
+.c{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace;fill:#c9d3ff}
+.lbl{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace;fill:#8b98c9;letter-spacing:2px;font-size:15px;font-weight:600}
+.g{fill:url(#accent)}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</defs>
+<rect x="7" y="7" width="486" height="276" rx="18" fill="url(#bg)"/>
+<rect x="7" y="7" width="486" height="276" rx="18" fill="url(#glow)"/>
+<rect x="7.5" y="7.5" width="485" height="275" rx="17.5" fill="none" stroke="#1f2a4a"/>
+
+<text class="lbl" x="36" y="58">IMPACT</text>
+<line x1="174" y1="110" x2="174" y2="206" stroke="#1f2a4a"/><line x1="326" y1="110" x2="326" y2="206" stroke="#1f2a4a"/>
+<text class="g" x="98" y="158" font-size="46" font-weight="800" text-anchor="middle" style="font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">−40%</text><text class="m" x="98" y="196" font-size="18" text-anchor="middle">LLM latency</text><text class="g" x="250" y="158" font-size="46" font-weight="800" text-anchor="middle" style="font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">4×</text><text class="m" x="250" y="196" font-size="18" text-anchor="middle">faster API</text><text class="g" x="402" y="158" font-size="46" font-weight="800" text-anchor="middle" style="font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">1st</text><text class="m" x="402" y="196" font-size="18" text-anchor="middle">at a hackathon</text>
+<text class="m" x="36" y="256" font-size="17">Faster models, faster APIs, and one trophy.</text>
+
+</svg>
