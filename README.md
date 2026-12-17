@@ -1,70 +1,35 @@
-![Yasin Reisoglu — AI Engineer. A ferry crossing the Bosphorus at sunset.](assets/bosphorus.gif)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Yasin Reisoglu, AI Engineer: LLM apps, RAG and AI agents">
+</picture>
 
-**Istanbul, Türkiye** · [LinkedIn](https://linkedin.com/in/yasinreisoglu)
+<div align="center">
 
-I build **LLM applications** and the backend services behind them. At Novus AI, I worked with healthcare teams from the first requirements session through launch, building retrieval-augmented generation (RAG) pipelines and multi-agent systems in Python.
+<a href="https://linkedin.com/in/yasinreisoglu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:yasinreisoglu@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
 
-At **Orion Innovation Turkey**, I now lead two JavaScript migrations in parallel, from ES5 to ES6 and from Duktape to V8. AI pipelines propose changes, and engineers review each one before it moves forward.
+</div>
 
-## Engineering highlights
-
-- **40% lower LLM response latency** at Novus AI. I worked across teams to optimize the model serving path and tracked retrieval quality separately through RAG evaluations.
-- **800 ms → 200 ms** average API response time at ElephantApps. I tuned PostgreSQL queries and reduced response payloads by 90%.
-- **Five engineers** on the team I led at ElephantApps. We built a serverless survey analytics application with Leesman's international team.
-
-## Selected projects
+I build **production LLM apps**: RAG pipelines, multi-agent systems and MCP integrations.
+Lately: AI pipelines that migrate legacy JavaScript, with a human reviewing every change.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<img src="assets/ads.png" width="24" alt=""> &nbsp; **[Generative AI Ad Platform](https://github.com/yreisoglu/hackathon-backend)**
-
-**1st place · Teknasyon Hackathon 2024**
-
-Our team used past campaign results to suggest budgets and audiences, then generated ad copy and images. [Explore the dashboard](https://github.com/yreisoglu/hackathon-frontend).
-
-`OpenAI API` `Express` `MongoDB`
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/mcp.png" width="24" alt=""> &nbsp; **[MCP Client](https://github.com/yreisoglu/mcp-client)**
-
-A REST interface for Claude and MCP tools. Each request starts a local MCP server over stdio, discovers its tools and closes the process after the response.
-
-`TypeScript` `MCP` `REST`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="assets/sync.png" width="24" alt=""> &nbsp; **[Stremio Sync](https://github.com/yreisoglu/stremio-sync)**
-
-A watch party extension that keeps playback in sync across browsers. It compensates for network delay and waits when someone is buffering.
-
-`Node.js` `WebSockets`
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/exam.png" width="24" alt=""> &nbsp; **[University Exam Simulation](https://github.com/yreisoglu/university-exam-simulation)**
-
-A university admissions simulation for 1,000 students. The scoring algorithm uses the most viewed Turkish Wikipedia articles on a date you choose.
-
-`NestJS` `MongoDB` `TypeScript`
-
-</td>
+<td align="center" width="25%"><h2>−40%</h2>LLM latency</td>
+<td align="center" width="25%"><h2>4×</h2>faster API</td>
+<td align="center" width="25%"><h2>5</h2>engineers led</td>
+<td align="center" width="25%"><h2>🥇</h2>hackathon win</td>
 </tr>
 </table>
 
-## Tools I work with
+### Built with
 
-| Area | Technologies |
-| --- | --- |
-| AI & retrieval | Python, LangChain, LlamaIndex, OpenAI API, MCP, vector databases |
-| Backend & data | TypeScript, Node.js, GraphQL, PostgreSQL, MongoDB, Kafka, MQTT |
-| Infrastructure | AWS Lambda, DynamoDB, Docker, Kubernetes, CI/CD |
+<img src="https://skillicons.dev/icons?i=py,ts,nodejs,aws,docker,kubernetes,postgres,mongodb,kafka,graphql" alt="Python, TypeScript, Node.js, AWS, Docker, Kubernetes, PostgreSQL, MongoDB, Kafka, GraphQL">
 
-AWS Certified Cloud Practitioner · B.Sc. in Computer Engineering, Bartin University
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/LlamaIndex-000000?style=for-the-badge" alt="LlamaIndex"> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"> <img src="https://img.shields.io/badge/MCP-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Model Context Protocol">
+
+### Projects
+
+- 🥇 [**Generative AI Ad Platform**](https://github.com/yreisoglu/hackathon-backend): hackathon winner, makes ads and posts them
+- 🔌 [**MCP Client**](https://github.com/yreisoglu/mcp-client): any MCP server, called through REST
+- 🎬 [**Stremio Sync**](https://github.com/yreisoglu/stremio-sync): watch party with synced playback

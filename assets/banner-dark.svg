@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t">
+  <title id="t">Yasin Reisoglu, AI Engineer: LLM apps, RAG and AI agents</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#111a33"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c9cff"/>
+      <stop offset="0.5" stop-color="#b48cff"/>
+      <stop offset="1" stop-color="#4fd1c5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .name{font:800 64px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:url(#ink)}
+      .role{font:600 26px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6ebff}
+      .sub{font:400 19px ui-monospace,'SFMono-Regular',Consolas,monospace;fill:#8b98c9}
+      .edge{stroke:#7c9cff;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 6;animation:flow 3s linear infinite}
+      .node{fill:#0b1020;stroke-width:2.5}
+      .pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      .d1{animation-delay:.4s}.d2{animation-delay:.8s}.d3{animation-delay:1.2s}.d4{animation-delay:1.6s}
+      .lbl{font:600 13px ui-monospace,Consolas,monospace;fill:#c9d3ff}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes flow{to{stroke-dashoffset:-24}}
+      @keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.12)}}
+      @keyframes blink{50%{opacity:0}}
+      @media (prefers-reduced-motion: reduce){.edge,.pulse,.cursor{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
+
+  <!-- agent graph: query -> retrieve/agents -> answer -->
+  <g>
+    <path class="edge" d="M790 160 L890 90 M790 160 L890 160 M790 160 L890 230 M890 90 L1010 160 M890 160 L1010 160 M890 230 L1010 160 M1010 160 L1110 160"/>
+    <circle class="node pulse" cx="790" cy="160" r="16" stroke="#7c9cff"/>
+    <circle class="node pulse d1" cx="890" cy="90" r="16" stroke="#b48cff"/>
+    <circle class="node pulse d2" cx="890" cy="160" r="16" stroke="#b48cff"/>
+    <circle class="node pulse d3" cx="890" cy="230" r="16" stroke="#b48cff"/>
+    <circle class="node pulse d4" cx="1010" cy="160" r="20" stroke="#4fd1c5"/>
+    <circle class="node pulse" cx="1110" cy="160" r="12" stroke="#4fd1c5"/>
+    <text class="lbl" x="790" y="200" text-anchor="middle">query</text>
+    <text class="lbl" x="890" y="62" text-anchor="middle">RAG</text>
+    <text class="lbl" x="925" y="165">agent</text>
+    <text class="lbl" x="890" y="270" text-anchor="middle">MCP</text>
+    <text class="lbl" x="1010" y="205" text-anchor="middle">LLM</text>
+  </g>
+
+  <text class="name" x="64" y="140">Yasin Reisoglu</text>
+  <text class="role" x="66" y="190">AI Engineer · LLM apps, RAG &amp; AI agents</text>
+  <text class="sub" x="66" y="236">&gt; 5+ yrs shipping backends · Istanbul<tspan class="cursor">▍</tspan></text>
+</svg>
