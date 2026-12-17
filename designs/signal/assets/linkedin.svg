@@ -28,7 +28,7 @@
 <path transform="translate(61893.565)" d="M330 0H166V1516H330Z"/>
 <path transform="translate(62388.870)" d="M994 0H830V162H826Q724 -24 510 -24Q144 -24 144 412V1024H307V438Q307 114 555 114Q675 114 752.5 202.5Q830 291 830 434V1024H994Z"/>
 </g>
-<g fill="#59F2D0" transform="translate(0 1494.0) scale(0.01904296875 -0.01904296875)">
+<g class="outward" style="animation-delay:7.77s"><g fill="#59F2D0" transform="translate(0 1494.0) scale(0.01904296875 -0.01904296875)">
 <path transform="translate(47734.154)" d="M231 174 1069 1012H901L797 1116L1257 1108L1262 1104L1270 643L1165 748V920L326 80Z"/>
 </g>
-</svg>
+</g><style>@media(prefers-reduced-motion:no-preference){.outward{animation:outward 9.6s ease-in-out infinite}@keyframes outward{0%,12%,100%{transform:translate(0,0)}6%{transform:translate(7px,-7px)}}}</style></svg>

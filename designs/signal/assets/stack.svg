@@ -281,4 +281,4 @@
 <path transform="translate(59017.739)" d="M766 -24Q462 -24 277 177Q94 378 94 700Q94 1047 281 1252Q469 1458 790 1458Q1086 1458 1268 1258Q1450 1058 1450 735Q1450 384 1264 180Q1220 131 1170 96L1573 -193H1268L998 9Q892 -24 766 -24ZM778 1306Q552 1306 411 1143Q270 980 270 715Q270 451 407 288Q545 127 766 127Q1002 127 1138 281Q1274 435 1274 712Q1274 997 1142 1151Q1010 1306 778 1306Z"/>
 <path transform="translate(60562.087)" d="M932 0H188V1434H356V152H932Z"/>
 </g>
-</svg>
+<style>@media(prefers-reduced-motion:no-preference){.trace{animation:trace 9.6s ease-in-out infinite}@keyframes trace{0%{opacity:0;stroke-dashoffset:68}4%,11%{opacity:.85}16%,100%{opacity:0;stroke-dashoffset:-367}}}</style><path class="trace" style="animation-delay:4.55s" d="M74 1006h367" stroke="#59F2D0" fill="none" stroke-width="2.5" stroke-linecap="round" opacity="0" stroke-dasharray="68 470"/><path class="trace" style="animation-delay:5.8s" d="M528 1006h367" stroke="#59F2D0" fill="none" stroke-width="2.5" stroke-linecap="round" opacity="0" stroke-dasharray="68 470"/></svg>

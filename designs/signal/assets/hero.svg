@@ -1,31 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="366" viewBox="0 0 1000 366"><title>Yasin Reisoglu, AI engineer in Istanbul. I build LLM apps that ship: RAG pipelines, multi-agent systems and MCP tools, running in production.</title><rect x="0" y="0" width="1000" height="366" fill="#091427"/>
 <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.3" fill="#28405C" /></pattern></defs>
-<rect x="0" y="0" width="1000" height="365" rx="0" fill="url(#dots)" stroke="none" />
-<path d="M702 206l116 -60 116 60 -116 60Z" fill="#163253" stroke="#59F2D0" stroke-width="2" />
+<rect x="0" y="0" width="1000" height="365" rx="0" fill="url(#dots)" stroke="none" /><style>@media(prefers-reduced-motion:no-preference){.l0{animation:lift0 4.8s ease-in-out 0.0s infinite}@keyframes lift0{0%,12%,94%,100%{transform:translateY(0)}52%{transform:translateY(32px)}}.l1{animation:lift1 4.8s ease-in-out 0.09s infinite}@keyframes lift1{0%,12%,94%,100%{transform:translateY(0)}52%{transform:translateY(15px)}}.l2{animation:lift2 4.8s ease-in-out 0.18s infinite}@keyframes lift2{0%,12%,94%,100%{transform:translateY(0)}52%{transform:translateY(-2px)}}.l3{animation:lift3 4.8s ease-in-out 0.27s infinite}@keyframes lift3{0%,12%,94%,100%{transform:translateY(0)}52%{transform:translateY(-19px)}}}</style><g class="l0"><path d="M702 206l116 -60 116 60 -116 60Z" fill="#163253" stroke="#59F2D0" stroke-width="2" />
 <path d="M721 196L837 256" stroke="#55BFB8" stroke-width="1" />
 <path d="M740 186L856 246" stroke="#55BFB8" stroke-width="1" />
 <path d="M759 176L875 236" stroke="#55BFB8" stroke-width="1" />
 <path d="M778 166L894 226" stroke="#55BFB8" stroke-width="1" />
-<path d="M797 156L913 216" stroke="#55BFB8" stroke-width="1" />
-<path d="M702 169l116 -60 116 60 -116 60Z" fill="#164463" stroke="#59F2D0" stroke-width="2" />
+<path d="M797 156L913 216" stroke="#55BFB8" stroke-width="1" /></g><g class="l1"><path d="M702 169l116 -60 116 60 -116 60Z" fill="#164463" stroke="#59F2D0" stroke-width="2" />
 <path d="M721 159L837 219" stroke="#55BFB8" stroke-width="1" />
 <path d="M740 149L856 209" stroke="#55BFB8" stroke-width="1" />
 <path d="M759 139L875 199" stroke="#55BFB8" stroke-width="1" />
 <path d="M778 129L894 189" stroke="#55BFB8" stroke-width="1" />
-<path d="M797 119L913 179" stroke="#55BFB8" stroke-width="1" />
-<path d="M702 132l116 -60 116 60 -116 60Z" fill="#116062" stroke="#59F2D0" stroke-width="2" />
+<path d="M797 119L913 179" stroke="#55BFB8" stroke-width="1" /></g><g class="l2"><path d="M702 132l116 -60 116 60 -116 60Z" fill="#116062" stroke="#59F2D0" stroke-width="2" />
 <path d="M721 122L837 182" stroke="#55BFB8" stroke-width="1" />
 <path d="M740 112L856 172" stroke="#55BFB8" stroke-width="1" />
 <path d="M759 102L875 162" stroke="#55BFB8" stroke-width="1" />
 <path d="M778 92L894 152" stroke="#55BFB8" stroke-width="1" />
-<path d="M797 82L913 142" stroke="#55BFB8" stroke-width="1" />
-<path d="M702 95l116 -60 116 60 -116 60Z" fill="#128678" stroke="#59F2D0" stroke-width="2" />
+<path d="M797 82L913 142" stroke="#55BFB8" stroke-width="1" /></g><g class="l3"><path d="M702 95l116 -60 116 60 -116 60Z" fill="#128678" stroke="#59F2D0" stroke-width="2" />
 <path d="M721 85L837 145" stroke="#55BFB8" stroke-width="1" />
 <path d="M740 75L856 135" stroke="#55BFB8" stroke-width="1" />
 <path d="M759 65L875 125" stroke="#55BFB8" stroke-width="1" />
 <path d="M778 55L894 115" stroke="#55BFB8" stroke-width="1" />
-<path d="M797 45L913 105" stroke="#55BFB8" stroke-width="1" />
-<g fill="#EFF6FF" transform="translate(0 130.0) scale(0.041015625 -0.041015625)">
+<path d="M797 45L913 105" stroke="#55BFB8" stroke-width="1" /></g><g fill="#EFF6FF" transform="translate(0 130.0) scale(0.041015625 -0.041015625)">
 <path transform="translate(1267.810)" d="M1245 1434 778 510V0H455V504L0 1434H369L600 899Q606 884 633 782H637Q650 854 668 895L903 1434Z"/>
 <path transform="translate(2228.952)" d="M985 0H686V147H682Q579 -25 377 -25Q228 -25 142.5 59.5Q57 144 57 285Q57 583 410 629L688 666Q688 834 506 834Q323 834 158 725V963Q224 997 338.5 1023.0Q453 1049 547 1049Q985 1049 985 612ZM688 416V485L502 461Q348 441 348 322Q348 268 385.5 233.5Q423 199 487 199Q576 199 632.0 260.5Q688 322 688 416Z"/>
 <path transform="translate(3233.524)" d="M66 27V283Q144 236 221.5 213.0Q299 190 368 190Q452 190 500.5 213.0Q549 236 549 283Q549 313 527.0 333.0Q505 353 470.5 368.0Q436 383 395.0 395.0Q354 407 316 422Q255 445 208.5 471.5Q162 498 130.5 533.0Q99 568 82.5 614.0Q66 660 66 723Q66 809 103.5 871.0Q141 933 203.5 972.5Q266 1012 346.5 1030.5Q427 1049 514 1049Q582 1049 652.0 1038.5Q722 1028 790 1008V764Q730 799 661.5 816.5Q593 834 527 834Q496 834 468.5 828.5Q441 823 420.0 812.5Q399 802 387.0 785.5Q375 769 375 748Q375 720 393.0 700.0Q411 680 440.0 665.5Q469 651 504.5 639.5Q540 628 575 616Q638 594 689.0 568.0Q740 542 776.5 507.0Q813 472 832.5 425.0Q852 378 852 313Q852 222 812.5 157.5Q773 93 707.5 52.5Q642 12 556.5 -6.5Q471 -25 379 -25Q210 -25 66 27Z"/>
