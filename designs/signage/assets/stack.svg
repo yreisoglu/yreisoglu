@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="496" viewBox="0 0 750 372" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="484" viewBox="0 0 750 363" role="img" aria-labelledby="t">
 <title id="t">AI: RAG, multi-agent systems, MCP, RAG evaluation, LangChain, LlamaIndex, OpenAI API, embeddings, vector databases. Backend: Python, TypeScript, JavaScript, Node.js, AWS, Docker, Kubernetes, CI/CD, PostgreSQL, MongoDB, Kafka, MQTT, GraphQL.</title>
 <defs>
 <g>
